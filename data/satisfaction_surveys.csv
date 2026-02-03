@@ -1,0 +1,151 @@
+survey_id,patient_id,appointment_id,department,rating,feedback_text,survey_date
+SRV_001,PAT_002,APT_0002,Cardiology,2,"The wait time was absolutely unacceptable. I waited over 45 minutes past my appointment time. The doctor seemed rushed and didn't answer all my questions about my heart medication.",2024-01-13
+SRV_002,PAT_003,APT_0003,OB/GYN,5,"Dr. Martinez was wonderful! She took the time to explain everything about my pregnancy and made me feel very comfortable. The staff was friendly and the facility was clean.",2024-02-16
+SRV_003,PAT_004,APT_0004,Pulmonology,3,"The doctor was knowledgeable but the wait was too long. I also had trouble finding parking in the garage. My COPD treatment plan seems good though.",2024-01-19
+SRV_004,PAT_005,APT_0005,Psychiatry,5,"My therapist is excellent. The session was helpful and I feel like we're making real progress with my depression treatment. Very grateful for the care I receive here.",2024-01-21
+SRV_005,PAT_006,APT_0006,Cardiology,1,"Extremely disappointed. Waited nearly an hour, the doctor spent only 5 minutes with me, and nobody explained my test results properly. I'm considering switching providers.",2024-01-23
+SRV_006,PAT_007,APT_0007,Primary Care,4,"Good experience overall. Dr. Chen was thorough during my checkup. Only complaint is the online portal is confusing to navigate for test results.",2024-01-26
+SRV_007,PAT_009,APT_0009,Oncology,5,"The oncology team is incredible. They are compassionate, explain everything clearly, and coordinate my care seamlessly. The infusion center staff are like family now.",2024-02-02
+SRV_008,PAT_011,APT_0011,Endocrinology,2,"My diabetes management has not improved. I feel like my doctor isn't listening to my concerns about side effects from the medication. The wait time was also 40 minutes.",2024-02-06
+SRV_009,PAT_012,APT_0012,Orthopedics,4,"Dr. Kim was great with my sports injury. Got me scheduled for physical therapy quickly. The front desk staff could be friendlier though.",2024-04-09
+SRV_010,PAT_013,APT_0013,Cardiology,4,"Emergency visit was handled efficiently. The cardiac team responded quickly to my chest pain. Very professional care, would recommend.",2024-02-11
+SRV_011,PAT_015,APT_0015,Rheumatology,3,"Average experience. Doctor was okay but I had to wait 30+ minutes. My arthritis is still not well controlled despite multiple visits.",2024-02-16
+SRV_012,PAT_017,APT_0017,Pulmonology,2,"Very frustrated with the long wait times in pulmonology. My COPD is getting worse and I feel like I'm not getting the attention I need. Need better communication.",2024-02-21
+SRV_013,PAT_020,APT_0020,Oncology,5,"Amazing care team. They treat me like a person, not just a patient. The cancer treatment process is scary but they make it as comfortable as possible.",2024-03-01
+SRV_014,PAT_022,APT_0027,Cardiology,1,"This cardiology department has serious problems. I've complained about wait times multiple times and nothing changes. My heart condition needs better follow-up care.",2024-03-06
+SRV_015,PAT_023,APT_0028,Endocrinology,3,"The doctor was nice but seemed distracted. My diabetes numbers aren't improving and I need more support with diet and lifestyle changes.",2024-03-09
+SRV_016,PAT_025,APT_0030,Oncology,5,"Best medical team I've ever worked with. They coordinate everything perfectly between chemo sessions and check-ins. Truly grateful for their dedication.",2024-03-16
+SRV_017,PAT_027,APT_0032,Pulmonology,2,"Emergency visit for breathing issues. While they stabilized me, the discharge instructions were confusing and I had to call back twice for clarification.",2024-03-21
+SRV_018,PAT_029,APT_0034,Rheumatology,3,"My arthritis treatment is just okay. I wish the doctor would consider alternative therapies. The office is always running behind schedule.",2024-03-26
+SRV_019,PAT_032,APT_0037,Cardiology,2,"Another long wait in cardiology. I arrived on time and waited 50 minutes. My heart failure symptoms concern me and I don't feel heard.",2024-04-06
+SRV_020,PAT_035,APT_0040,Pulmonology,2,"Wait times are getting worse. My COPD needs regular monitoring but I dread coming here because of the disorganization. Staff seem overwhelmed.",2024-04-16
+SRV_021,PAT_006,APT_0041,Cardiology,2,"Same problems as before - excessive wait time, rushed appointment, poor communication about my heart medication changes. Very disappointed.",2024-04-19
+SRV_022,PAT_009,APT_0042,Oncology,5,"Consistently excellent care. The team remembers my preferences and always follows up. Making cancer treatment as bearable as possible.",2024-04-23
+SRV_023,PAT_011,APT_0043,Endocrinology,3,"Still struggling with my diabetes management. Doctor changed my medication again but didn't explain why the previous one didn't work.",2024-04-26
+SRV_024,PAT_013,APT_0044,Cardiology,3,"Better experience this time - wait was only 20 minutes. Doctor was more attentive but I still have concerns about my heart medication dosage.",2024-04-29
+SRV_025,PAT_017,APT_0045,Pulmonology,1,"Worst visit yet. Waited over an hour, doctor was dismissive about my breathing problems. I'm going to file a formal complaint about pulmonology.",2024-05-02
+SRV_026,PAT_022,APT_0047,Cardiology,3,"Emergency visit was handled well but follow-up communication was lacking. Had to call multiple times to get my test results explained.",2024-05-09
+SRV_027,PAT_040,APT_0050,Cardiology,2,"The cardiology department really needs to address their scheduling issues. Every visit involves excessive waiting. My heart health deserves better.",2024-05-19
+SRV_028,PAT_037,APT_0052,Endocrinology,3,"Average visit. My diabetes is somewhat controlled but I feel like we're just going through the motions. Need more personalized care.",2024-05-21
+SRV_029,PAT_016,APT_0058,Psychiatry,5,"My mental health has improved significantly. The therapy sessions are helping with my depression and the psychiatrist listens carefully to my concerns.",2024-06-02
+SRV_030,PAT_021,APT_0060,Psychiatry,4,"Good session. I appreciate that they're flexible with appointment times and the telehealth option is convenient for my anxiety treatment.",2024-06-09
+SRV_031,PAT_001,APT_0021,Endocrinology,4,"My diabetes management is improving. Dr. Lee adjusted my insulin and took time to discuss nutrition. Wait was reasonable at 20 minutes.",2024-03-16
+SRV_032,PAT_008,APT_0008,Endocrinology,4,"Good care for my diabetes. The nurse educator was especially helpful with explaining my glucose monitoring system.",2024-01-29
+SRV_033,PAT_010,APT_0010,OB/GYN,5,"Excellent prenatal care! The whole team is supportive and thorough. I feel confident about my pregnancy journey here.",2024-03-21
+SRV_034,PAT_014,APT_0029,Primary Care,3,"Doctor was fine but the wait was longer than expected. Wish the online scheduling system was more user-friendly.",2024-03-13
+SRV_035,PAT_019,APT_0059,Endocrinology,3,"Consistent care but I feel like my diabetes treatment has plateaued. Hoping for some new approaches at my next visit.",2024-06-06
+SRV_036,PAT_042,APT_0062,Cardiology,2,"The wait time was nearly an hour. When I finally saw the doctor, he seemed distracted and didn't fully address my chest discomfort concerns.",2024-01-31
+SRV_037,PAT_044,APT_0064,Pulmonology,2,"My COPD keeps getting worse despite regular visits. The department seems understaffed and overwhelmed. Communication is very poor.",2024-02-16
+SRV_038,PAT_045,APT_0065,OB/GYN,5,"Wonderful prenatal experience! The midwife was patient and answered all my questions. The ultrasound technician was also very kind.",2024-02-02
+SRV_039,PAT_046,APT_0066,Oncology,5,"The cancer care team is exceptional. They coordinate all my appointments and always make sure I understand my treatment plan.",2024-02-21
+SRV_040,PAT_048,APT_0068,Primary Care,4,"Good checkup. Dr. Williams was thorough and took time to explain my blood work results. Minor wait time issue.",2024-08-16
+SRV_041,PAT_050,APT_0070,Psychiatry,5,"Starting therapy here was the best decision. My anxiety is much more manageable now. The therapist creates a safe and supportive environment.",2024-01-06
+SRV_042,PAT_052,APT_0072,Cardiology,2,"Frustrated with cardiology again. Long wait, brief appointment, and my heart palpitations are still not properly diagnosed.",2024-03-23
+SRV_043,PAT_054,APT_0074,Pulmonology,2,"The pulmonology department is struggling. I waited 50 minutes and the doctor barely looked at my recent scans. Very concerning.",2024-03-01
+SRV_044,PAT_055,APT_0075,OB/GYN,5,"Amazing prenatal care! Every appointment has been smooth and informative. The staff truly cares about expectant mothers.",2024-03-16
+SRV_045,PAT_056,APT_0076,Oncology,5,"The oncology team continues to exceed expectations. They're fighting this cancer with me and I couldn't ask for better care.",2024-05-11
+SRV_046,PAT_057,APT_0077,Psychiatry,5,"My depression has improved dramatically since starting therapy here. The psychiatrist is compassionate and really listens.",2024-02-13
+SRV_047,PAT_059,APT_0079,Cardiology,2,"Same old story with cardiology - excessive wait times and rushed appointments. My blood pressure medication needs adjustment but felt unheard.",2024-04-03
+SRV_048,PAT_061,APT_0081,Rheumatology,3,"My arthritis is somewhat managed but the wait times are consistently long. Would appreciate more attentive care.",2024-05-06
+SRV_049,PAT_063,APT_0083,Cardiology,2,"Very disappointed with my cardiology visit. Waited over 50 minutes and the doctor seemed overwhelmed. My AFib needs better monitoring.",2024-03-11
+SRV_050,PAT_064,APT_0084,Pulmonology,2,"Pulmonology continues to disappoint. My breathing tests were rushed and the results weren't properly explained. Need better care.",2024-08-21
+SRV_051,PAT_065,APT_0085,Psychiatry,5,"Excellent mental health support. My depression is well-managed now thanks to this wonderful team. Forever grateful.",2024-06-02
+SRV_052,PAT_067,APT_0087,OB/GYN,5,"Best OB/GYN experience I've ever had. The entire pregnancy journey has been smooth and well-supported.",2024-05-03
+SRV_053,PAT_068,APT_0088,Oncology,5,"Fighting cancer is hard but this team makes it manageable. They coordinate everything perfectly and truly care.",2024-09-06
+SRV_054,PAT_070,APT_0090,Cardiology,1,"Cardiology is a disaster. I've been waiting over 60 minutes for every appointment for the past year. My heart condition is serious and deserves better.",2024-06-26
+SRV_055,PAT_071,APT_0091,Endocrinology,4,"Good diabetes care. My A1C is improving and the doctor takes time to review my glucose logs. Minor wait time.",2024-04-21
+SRV_056,PAT_074,APT_0094,Pulmonology,2,"My COPD is not improving. The pulmonology department seems overwhelmed and I'm not getting the attention my condition requires.",2024-03-16
+SRV_057,PAT_075,APT_0095,Psychiatry,5,"Therapy has been life-changing. My anxiety is so much better and I actually look forward to my sessions now.",2024-09-11
+SRV_058,PAT_076,APT_0096,Oncology,5,"Incredible oncology team. They make a scary situation feel manageable with their expertise and compassion.",2024-04-16
+SRV_059,PAT_078,APT_0098,Cardiology,2,"Cardiology needs serious improvement. Long waits, brief appointments, and poor communication about my heart failure management.",2024-01-16
+SRV_060,PAT_079,APT_0099,Rheumatology,3,"Average rheumatology care. My joints still hurt despite treatment. Hoping for better results with the new medication.",2024-07-02
+SRV_061,PAT_081,APT_0101,Endocrinology,3,"My diabetes care is okay but could be better. Doctor is knowledgeable but appointments feel rushed.",2024-08-02
+SRV_062,PAT_083,APT_0103,Cardiology,2,"Waited 58 minutes today. This is unacceptable for a heart patient. The cardiology department needs more staff or better scheduling.",2024-05-29
+SRV_063,PAT_084,APT_0104,Pulmonology,2,"Pulmonology care is getting worse. My COPD exacerbations are increasing and I don't feel like anyone is paying attention.",2024-10-06
+SRV_064,PAT_085,APT_0105,Psychiatry,5,"My mental health journey has been transformed by this team. The therapy and medication management are excellent.",2024-04-02
+SRV_065,PAT_087,APT_0107,OB/GYN,5,"Outstanding prenatal care! Every appointment is well-organized and informative. The staff is wonderful.",2024-05-29
+SRV_066,PAT_088,APT_0108,Oncology,5,"The oncology department is the gold standard. Compassionate, organized, and thorough. Thank you for everything.",2024-09-21
+SRV_067,PAT_089,APT_0109,Endocrinology,4,"Good progress with my diabetes management. Doctor adjusted my medication and I'm seeing better numbers.",2024-07-26
+SRV_068,PAT_090,APT_0110,Cardiology,2,"Another frustrating visit to cardiology. The wait was 60 minutes and the appointment itself was only 10 minutes.",2024-05-06
+SRV_069,PAT_092,APT_0112,Psychiatry,5,"Mental health care here is exceptional. My anxiety is well-controlled and I have great coping strategies now.",2024-10-16
+SRV_070,PAT_094,APT_0114,Pulmonology,2,"Pulmonology continues to disappoint. Long waits, poor communication, and my breathing hasn't improved.",2024-07-11
+SRV_071,PAT_095,APT_0115,Psychiatry,5,"Life-changing therapy experience. My depression is under control for the first time in years.",2024-01-21
+SRV_072,PAT_096,APT_0116,Rheumatology,3,"Rheumatology is okay. My arthritis is somewhat managed but I feel like there could be better treatment options.",2024-09-02
+SRV_073,PAT_097,APT_0117,OB/GYN,5,"Excellent prenatal care from start to finish. The team is supportive and knowledgeable.",2024-04-02
+SRV_074,PAT_098,APT_0118,Cardiology,2,"The cardiology department is failing patients. I waited over 55 minutes and my heart medication concerns were dismissed.",2024-10-21
+SRV_075,PAT_099,APT_0119,Endocrinology,4,"My diabetes is improving. Doctor took time to explain the new treatment plan thoroughly.",2024-06-11
+SRV_076,PAT_101,APT_0121,Oncology,5,"Oncology team is phenomenal. They guide me through every step of treatment with compassion and expertise.",2024-05-21
+SRV_077,PAT_103,APT_0123,Pulmonology,2,"Fed up with pulmonology. My COPD is getting worse and every visit involves long waits and rushed care.",2024-07-26
+SRV_078,PAT_104,APT_0124,Endocrinology,3,"Diabetes care is adequate but I'd like more proactive management. Numbers are stable but not optimal.",2024-08-26
+SRV_079,PAT_106,APT_0126,Psychiatry,5,"Starting therapy was the best thing I did for my depression. The team here truly cares.",2024-03-02
+SRV_080,PAT_107,APT_0127,OB/GYN,5,"Wonderful pregnancy care! The OB/GYN team has been supportive throughout my entire pregnancy.",2024-06-16
+SRV_081,PAT_108,APT_0128,Cardiology,2,"Cardiology continues to disappoint. Long waits are the norm and my heart condition needs more attention.",2024-02-06
+SRV_082,PAT_110,APT_0130,Cardiology,2,"Same issues with cardiology - excessive waiting, brief appointments, poor follow-up communication.",2024-03-29
+SRV_083,PAT_111,APT_0131,Pulmonology,2,"Pulmonology department is overwhelmed. My breathing problems are not being addressed adequately.",2024-12-11
+SRV_084,PAT_112,APT_0132,Psychiatry,5,"Excellent anxiety treatment. The therapy sessions have given me tools to manage my condition effectively.",2024-08-02
+SRV_085,PAT_114,APT_0134,Endocrinology,3,"Diabetes care is okay. Would appreciate more time with the doctor to discuss lifestyle changes.",2024-09-02
+SRV_086,PAT_115,APT_0135,Psychiatry,5,"My depression is much better thanks to this amazing team. Therapy has been transformative.",2024-11-16
+SRV_087,PAT_116,APT_0136,Oncology,5,"Cancer treatment is scary but this team makes it manageable. They're with me every step of the way.",2024-07-06
+SRV_088,PAT_118,APT_0138,Cardiology,2,"Cardiology needs a complete overhaul. Wait times are unacceptable for patients with heart conditions.",2024-09-16
+SRV_089,PAT_120,APT_0140,OB/GYN,5,"Best prenatal care experience! The whole team is dedicated and supportive.",2024-06-06
+SRV_090,PAT_121,APT_0141,Pulmonology,2,"Pulmonology is failing COPD patients like me. Long waits and inadequate care are the norm.",2024-06-02
+SRV_091,PAT_122,APT_0142,Endocrinology,4,"Diabetes management is going well. Doctor is attentive and explains treatment changes clearly.",2024-09-26
+SRV_092,PAT_123,APT_0143,Cardiology,2,"60 minute wait for a 10 minute appointment. Cardiology scheduling is broken.",2024-04-11
+SRV_093,PAT_125,APT_0145,Oncology,5,"The oncology team is incredible. Professional, caring, and always available when I have questions.",2024-01-26
+SRV_094,PAT_126,APT_0146,Psychiatry,5,"Therapy here has changed my life. My depression is manageable now and I have hope for the future.",2024-02-16
+SRV_095,PAT_128,APT_0148,Cardiology,2,"Disappointed again with cardiology. My heart condition is serious but I feel like just another number.",2024-08-11
+SRV_096,PAT_129,APT_0149,OB/GYN,5,"Outstanding prenatal care! Every visit is informative and the staff is genuinely caring.",2024-05-11
+SRV_097,PAT_130,APT_0150,Pulmonology,2,"Pulmonology waits are getting worse. My COPD needs attention but I dread coming here.",2024-05-31
+SRV_098,PAT_131,APT_0151,Endocrinology,3,"Diabetes care is stable but I feel stuck. Would like to explore new treatment options.",2024-03-02
+SRV_099,PAT_134,APT_0154,Oncology,5,"Fighting cancer with the best possible team. They make everything easier to handle.",2024-11-06
+SRV_100,PAT_136,APT_0156,Rheumatology,3,"Arthritis treatment is average. Some improvement but still significant joint pain.",2024-08-21
+SRV_101,PAT_137,APT_0157,OB/GYN,5,"Perfect prenatal care! The OB/GYN team has been fantastic throughout my pregnancy.",2024-05-21
+SRV_102,PAT_138,APT_0158,Cardiology,2,"Cardiology continues to fail patients. Long waits and poor communication are unacceptable.",2024-11-26
+SRV_103,PAT_139,APT_0159,Psychiatry,5,"Mental health support has been excellent. My depression is well-controlled now.",2024-05-11
+SRV_104,PAT_141,APT_0161,Pulmonology,2,"COPD patients deserve better than what pulmonology provides. Frustrated with poor care.",2024-07-21
+SRV_105,PAT_142,APT_0162,Psychiatry,5,"Anxiety is finally under control thanks to this wonderful therapy team.",2024-10-06
+SRV_106,PAT_143,APT_0163,Cardiology,2,"52 minute wait today. Cardiology needs to fix their scheduling problems immediately.",2024-04-21
+SRV_107,PAT_145,APT_0165,Oncology,5,"Cancer care here is world-class. The team coordinates everything seamlessly.",2024-11-16
+SRV_108,PAT_148,APT_0168,Endocrinology,3,"Diabetes management is okay but could be more proactive. Looking for better results.",2024-10-02
+SRV_109,PAT_149,APT_0169,Psychiatry,5,"Therapy has been transformative. My depression is manageable for the first time.",2024-11-21
+SRV_110,PAT_150,APT_0170,Cardiology,2,"Cardiology is consistently disappointing. Every visit involves long waits and rushed care.",2024-07-02
+SRV_111,PAT_151,APT_0182,Pulmonology,2,"My COPD is getting worse and pulmonology doesn't seem to care. Very frustrated.",2024-02-21
+SRV_112,PAT_156,APT_0175,Cardiology,2,"Heart patients deserve better than 55+ minute waits. Cardiology needs improvement.",2024-06-06
+SRV_113,PAT_157,APT_0077,Psychiatry,5,"Depression treatment has been excellent. I finally feel like myself again.",2024-02-26
+SRV_114,PAT_160,APT_0054,OB/GYN,5,"Wonderful pregnancy care from an amazing team. Highly recommend!",2024-05-23
+SRV_115,PAT_163,APT_0175,Cardiology,2,"Waited 55 minutes today. The cardiology department is clearly understaffed.",2024-06-06
+SRV_116,PAT_164,APT_0198,Endocrinology,3,"Diabetes care is stable but looking for more engagement from my care team.",2024-11-29
+SRV_117,PAT_165,APT_0105,Psychiatry,5,"Mental health support here is outstanding. My depression is finally controlled.",2024-04-02
+SRV_118,PAT_168,APT_0190,Oncology,5,"Cancer treatment with the best possible team. They make a difficult journey bearable.",2024-12-19
+SRV_119,PAT_170,APT_0176,Cardiology,2,"Cardiology failing again - 60 minute wait and a rushed appointment.",2024-09-21
+SRV_120,PAT_171,APT_0182,Pulmonology,2,"COPD care is inadequate. The department seems overwhelmed and understaffed.",2024-02-21
+SRV_121,PAT_175,APT_0208,Psychiatry,5,"Therapy has changed my life. My depression is manageable now.",2024-02-29
+SRV_122,PAT_176,APT_0189,Oncology,5,"Outstanding cancer care from a compassionate team.",2024-07-21
+SRV_123,PAT_177,APT_0230,OB/GYN,5,"Best prenatal care! The entire OB/GYN team is wonderful.",2024-06-19
+SRV_124,PAT_178,APT_0180,Cardiology,2,"Heart care here is disappointing. Long waits and poor communication.",2024-12-21
+SRV_125,PAT_181,APT_0185,Pulmonology,2,"Pulmonology is failing COPD patients. We deserve better care.",2024-10-16
+SRV_126,PAT_183,APT_0178,Cardiology,2,"Another long wait in cardiology. This department needs serious help.",2024-08-16
+SRV_127,PAT_184,APT_0197,Endocrinology,4,"Good diabetes management. Doctor took time to explain changes.",2024-09-19
+SRV_128,PAT_185,APT_0208,Psychiatry,5,"Depression treatment has been life-changing. So grateful.",2024-02-29
+SRV_129,PAT_187,APT_0225,OB/GYN,5,"Excellent prenatal experience from start to finish!",2024-06-26
+SRV_130,PAT_188,APT_0190,Oncology,5,"Cancer team is phenomenal. They coordinate everything perfectly.",2024-12-19
+SRV_131,PAT_190,APT_0179,Cardiology,2,"Cardiology waits are unacceptable. Heart patients need timely care.",2024-08-06
+SRV_132,PAT_191,APT_0219,Pulmonology,2,"My breathing problems aren't improving. Pulmonology needs better staffing.",2024-12-29
+SRV_133,PAT_194,APT_0199,Endocrinology,3,"Diabetes is stable but I'd like more proactive care.",2024-12-06
+SRV_134,PAT_196,APT_0187,Oncology,5,"Outstanding cancer care. The team makes everything manageable.",2024-08-21
+SRV_135,PAT_198,APT_0180,Cardiology,2,"Heart care is consistently disappointing. Long waits every time.",2024-12-21
+SRV_136,PAT_200,APT_0228,OB/GYN,5,"Best OB/GYN team! My pregnancy has been wonderfully supported.",2024-07-09
+SRV_137,PAT_201,APT_0183,Pulmonology,2,"COPD management is inadequate here. Very frustrated with care.",2024-09-11
+SRV_138,PAT_203,APT_0173,Cardiology,2,"Cardiology department needs major improvements. Waits are too long.",2024-06-11
+SRV_139,PAT_204,APT_0194,Endocrinology,4,"Good diabetes care. Numbers are improving with new treatment.",2024-07-31
+SRV_140,PAT_205,APT_0206,Psychiatry,5,"Mental health support is excellent. Depression is under control.",2024-06-13
+SRV_141,PAT_208,APT_0188,Oncology,5,"Cancer care team is amazing. Compassionate and professional.",2024-12-11
+SRV_142,PAT_210,APT_0179,Cardiology,2,"Heart patients deserve better than 55 minute waits.",2024-08-06
+SRV_143,PAT_211,APT_0217,Pulmonology,2,"Pulmonology is overwhelmed. My COPD needs more attention.",2024-11-19
+SRV_144,PAT_214,APT_0195,Endocrinology,3,"Diabetes stable but would like more engaged care.",2024-11-09
+SRV_145,PAT_215,APT_0210,Psychiatry,5,"Therapy has transformed my life. Depression is manageable now.",2024-08-19
+SRV_146,PAT_216,APT_0186,Oncology,5,"Cancer treatment with an incredible team. So grateful.",2024-05-26
+SRV_147,PAT_217,APT_0229,OB/GYN,5,"Outstanding prenatal care! The team is wonderful.",2024-06-02
+SRV_148,PAT_218,APT_0174,Cardiology,2,"Cardiology continues to disappoint with long waits.",2024-07-16
+SRV_149,PAT_221,APT_0184,Pulmonology,2,"COPD care needs major improvement. Very dissatisfied.",2024-08-29
+SRV_150,PAT_223,APT_0176,Cardiology,2,"Heart care is failing patients. Scheduling is broken.",2024-09-21

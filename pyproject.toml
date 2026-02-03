@@ -1,0 +1,23 @@
+[project]
+name = "agent-view"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=0.2.0",
+    "langchain-core>=0.2.0",
+    "langchain-snowflake>=0.2.2",
+    "langgraph>=0.2.0",
+    "python-dotenv>=1.2.1",
+    "snowflake-connector-python[secure-local-storage]>=4.2.0",
+    "snowflake-snowpark-python>=1.44.0",
+    "streamlit>=1.31.0",
+    "streamlit-agraph>=0.0.45",
+]
+
+[tool.uv]
+dev-dependencies = []
+
+[project.scripts]
+run-app = "streamlit run streamlit_app.py"

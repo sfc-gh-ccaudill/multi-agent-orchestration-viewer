@@ -1,0 +1,251 @@
+patient_id,age_group,gender,insurance_type,primary_condition,enrollment_date,zip_code,risk_score
+PAT_001,45-54,M,Commercial,Diabetes,2023-01-15,98101,Medium
+PAT_002,65-74,F,Medicare,Heart Disease,2022-06-20,98102,High
+PAT_003,25-34,F,Commercial,Pregnancy,2024-02-01,98103,Low
+PAT_004,55-64,M,Medicare,COPD,2022-11-10,98104,High
+PAT_005,35-44,M,Medicaid,Depression,2023-05-22,98105,Medium
+PAT_006,75+,F,Medicare,Heart Disease,2021-08-14,98106,High
+PAT_007,18-24,M,Commercial,Asthma,2024-01-05,98107,Low
+PAT_008,45-54,F,Commercial,Diabetes,2023-03-18,98108,Medium
+PAT_009,65-74,M,Medicare,Cancer,2022-09-30,98109,High
+PAT_010,35-44,F,Commercial,Pregnancy,2024-03-12,98110,Low
+PAT_011,55-64,F,Medicaid,Diabetes,2023-07-08,98101,High
+PAT_012,25-34,M,Commercial,Sports Injury,2024-04-01,98102,Low
+PAT_013,75+,M,Medicare,Heart Disease,2021-12-22,98103,High
+PAT_014,45-54,F,Commercial,Hypertension,2023-02-28,98104,Medium
+PAT_015,65-74,F,Medicare,Arthritis,2022-04-15,98105,Medium
+PAT_016,35-44,M,Commercial,Depression,2023-09-10,98106,Medium
+PAT_017,55-64,M,Medicare,COPD,2022-07-25,98107,High
+PAT_018,18-24,F,Medicaid,Pregnancy,2024-05-01,98108,Low
+PAT_019,45-54,M,Commercial,Diabetes,2023-06-14,98109,Medium
+PAT_020,75+,F,Medicare,Cancer,2021-10-05,98110,High
+PAT_021,25-34,F,Commercial,Anxiety,2024-02-20,98101,Low
+PAT_022,65-74,M,Medicare,Heart Disease,2022-03-08,98102,High
+PAT_023,35-44,F,Medicaid,Diabetes,2023-08-19,98103,Medium
+PAT_024,55-64,F,Commercial,Hypertension,2023-01-30,98104,Medium
+PAT_025,45-54,M,Medicare,Cancer,2022-12-12,98105,High
+PAT_026,18-24,M,Commercial,Sports Injury,2024-03-25,98106,Low
+PAT_027,75+,M,Medicare,COPD,2021-09-18,98107,High
+PAT_028,35-44,F,Commercial,Pregnancy,2024-04-10,98108,Low
+PAT_029,65-74,F,Medicare,Arthritis,2022-05-28,98109,Medium
+PAT_030,25-34,M,Medicaid,Depression,2023-10-05,98110,Medium
+PAT_031,55-64,M,Commercial,Diabetes,2023-04-22,98101,Medium
+PAT_032,45-54,F,Medicare,Heart Disease,2022-08-16,98102,High
+PAT_033,75+,F,Medicare,Cancer,2021-07-03,98103,High
+PAT_034,35-44,M,Commercial,Hypertension,2023-11-28,98104,Low
+PAT_035,65-74,M,Medicare,COPD,2022-02-14,98105,High
+PAT_036,18-24,F,Commercial,Anxiety,2024-01-18,98106,Low
+PAT_037,55-64,F,Medicaid,Diabetes,2023-05-09,98107,High
+PAT_038,45-54,M,Commercial,Sports Injury,2024-02-28,98108,Low
+PAT_039,25-34,F,Commercial,Pregnancy,2024-05-15,98109,Low
+PAT_040,75+,M,Medicare,Heart Disease,2021-11-20,98110,High
+PAT_041,45-54,F,Commercial,Diabetes,2023-02-10,98101,Medium
+PAT_042,65-74,M,Medicare,Heart Disease,2022-01-25,98102,High
+PAT_043,35-44,M,Commercial,Depression,2023-06-30,98103,Medium
+PAT_044,55-64,F,Medicare,COPD,2022-10-18,98104,High
+PAT_045,25-34,F,Medicaid,Pregnancy,2024-01-22,98105,Low
+PAT_046,75+,F,Medicare,Cancer,2021-05-11,98106,High
+PAT_047,18-24,M,Commercial,Asthma,2024-02-14,98107,Low
+PAT_048,45-54,M,Commercial,Hypertension,2023-08-05,98108,Medium
+PAT_049,65-74,F,Medicare,Arthritis,2022-07-12,98109,Medium
+PAT_050,35-44,F,Commercial,Anxiety,2023-12-01,98110,Low
+PAT_051,55-64,M,Medicaid,Diabetes,2023-03-28,98101,High
+PAT_052,45-54,F,Medicare,Heart Disease,2022-09-14,98102,High
+PAT_053,25-34,M,Commercial,Sports Injury,2024-04-18,98103,Low
+PAT_054,75+,M,Medicare,COPD,2021-06-22,98104,High
+PAT_055,35-44,F,Commercial,Pregnancy,2024-03-05,98105,Low
+PAT_056,65-74,M,Medicare,Cancer,2022-04-30,98106,High
+PAT_057,18-24,F,Medicaid,Depression,2024-01-10,98107,Medium
+PAT_058,55-64,F,Commercial,Hypertension,2023-07-22,98108,Medium
+PAT_059,45-54,M,Medicare,Heart Disease,2022-11-28,98109,High
+PAT_060,25-34,F,Commercial,Anxiety,2023-10-15,98110,Low
+PAT_061,75+,F,Medicare,Arthritis,2021-04-08,98101,Medium
+PAT_062,35-44,M,Commercial,Diabetes,2023-09-02,98102,Medium
+PAT_063,65-74,F,Medicare,Heart Disease,2022-02-20,98103,High
+PAT_064,55-64,M,Medicaid,COPD,2022-08-05,98104,High
+PAT_065,45-54,F,Commercial,Depression,2023-05-18,98105,Medium
+PAT_066,18-24,M,Commercial,Asthma,2024-03-10,98106,Low
+PAT_067,25-34,F,Commercial,Pregnancy,2024-04-25,98107,Low
+PAT_068,75+,M,Medicare,Cancer,2021-08-30,98108,High
+PAT_069,35-44,F,Medicare,Hypertension,2023-01-12,98109,Medium
+PAT_070,65-74,M,Medicare,Heart Disease,2022-06-08,98110,High
+PAT_071,55-64,F,Commercial,Diabetes,2023-04-05,98101,Medium
+PAT_072,45-54,M,Medicaid,Depression,2023-11-20,98102,Medium
+PAT_073,25-34,M,Commercial,Sports Injury,2024-05-08,98103,Low
+PAT_074,75+,F,Medicare,COPD,2021-10-25,98104,High
+PAT_075,35-44,F,Commercial,Anxiety,2023-08-28,98105,Low
+PAT_076,65-74,F,Medicare,Cancer,2022-03-15,98106,High
+PAT_077,18-24,F,Medicaid,Pregnancy,2024-02-05,98107,Low
+PAT_078,55-64,M,Medicare,Heart Disease,2022-12-01,98108,High
+PAT_079,45-54,F,Commercial,Arthritis,2023-06-22,98109,Medium
+PAT_080,25-34,M,Commercial,Asthma,2024-01-28,98110,Low
+PAT_081,75+,M,Medicare,Diabetes,2021-07-18,98101,High
+PAT_082,35-44,M,Commercial,Hypertension,2023-10-30,98102,Low
+PAT_083,65-74,F,Medicare,Heart Disease,2022-05-12,98103,High
+PAT_084,55-64,F,Medicaid,COPD,2022-09-25,98104,High
+PAT_085,45-54,M,Commercial,Depression,2023-03-08,98105,Medium
+PAT_086,18-24,M,Commercial,Sports Injury,2024-04-02,98106,Low
+PAT_087,25-34,F,Commercial,Pregnancy,2024-05-20,98107,Low
+PAT_088,75+,F,Medicare,Cancer,2021-09-05,98108,High
+PAT_089,35-44,F,Medicare,Diabetes,2023-07-15,98109,Medium
+PAT_090,65-74,M,Medicare,Heart Disease,2022-04-22,98110,High
+PAT_091,55-64,M,Commercial,Hypertension,2023-02-18,98101,Medium
+PAT_092,45-54,F,Medicaid,Anxiety,2023-09-28,98102,Low
+PAT_093,25-34,M,Commercial,Asthma,2024-02-22,98103,Low
+PAT_094,75+,M,Medicare,COPD,2021-06-10,98104,High
+PAT_095,35-44,F,Commercial,Depression,2023-12-15,98105,Medium
+PAT_096,65-74,F,Medicare,Arthritis,2022-08-28,98106,Medium
+PAT_097,18-24,F,Commercial,Pregnancy,2024-03-18,98107,Low
+PAT_098,55-64,F,Medicare,Heart Disease,2022-10-05,98108,High
+PAT_099,45-54,M,Commercial,Diabetes,2023-05-30,98109,Medium
+PAT_100,25-34,F,Medicaid,Anxiety,2023-11-08,98110,Low
+PAT_101,75+,F,Medicare,Cancer,2021-04-25,98101,High
+PAT_102,35-44,M,Commercial,Sports Injury,2024-01-15,98102,Low
+PAT_103,65-74,M,Medicare,COPD,2022-07-02,98103,High
+PAT_104,55-64,M,Medicaid,Diabetes,2023-08-12,98104,High
+PAT_105,45-54,F,Commercial,Hypertension,2023-01-25,98105,Medium
+PAT_106,18-24,M,Commercial,Depression,2024-02-08,98106,Medium
+PAT_107,25-34,F,Commercial,Pregnancy,2024-06-01,98107,Low
+PAT_108,75+,M,Medicare,Heart Disease,2021-11-12,98108,High
+PAT_109,35-44,F,Medicare,Arthritis,2023-04-18,98109,Medium
+PAT_110,65-74,F,Medicare,Heart Disease,2022-02-28,98110,High
+PAT_111,55-64,F,Commercial,COPD,2022-11-22,98101,High
+PAT_112,45-54,M,Commercial,Anxiety,2023-07-05,98102,Low
+PAT_113,25-34,M,Medicaid,Asthma,2024-03-28,98103,Low
+PAT_114,75+,F,Medicare,Diabetes,2021-08-08,98104,High
+PAT_115,35-44,F,Commercial,Depression,2023-10-22,98105,Medium
+PAT_116,65-74,M,Medicare,Cancer,2022-06-15,98106,High
+PAT_117,18-24,F,Commercial,Sports Injury,2024-04-12,98107,Low
+PAT_118,55-64,M,Medicare,Heart Disease,2022-09-08,98108,High
+PAT_119,45-54,F,Medicaid,Hypertension,2023-03-22,98109,Medium
+PAT_120,25-34,F,Commercial,Pregnancy,2024-05-28,98110,Low
+PAT_121,75+,M,Medicare,COPD,2021-05-20,98101,High
+PAT_122,35-44,M,Commercial,Diabetes,2023-09-15,98102,Medium
+PAT_123,65-74,F,Medicare,Heart Disease,2022-03-25,98103,High
+PAT_124,55-64,F,Commercial,Arthritis,2023-06-08,98104,Medium
+PAT_125,45-54,M,Medicare,Cancer,2022-12-20,98105,High
+PAT_126,18-24,M,Medicaid,Depression,2024-01-30,98106,Medium
+PAT_127,25-34,F,Commercial,Anxiety,2023-11-25,98107,Low
+PAT_128,75+,F,Medicare,Heart Disease,2021-07-28,98108,High
+PAT_129,35-44,F,Commercial,Pregnancy,2024-04-30,98109,Low
+PAT_130,65-74,M,Medicare,COPD,2022-05-18,98110,High
+PAT_131,55-64,M,Medicaid,Diabetes,2023-02-12,98101,High
+PAT_132,45-54,F,Commercial,Hypertension,2023-08-25,98102,Medium
+PAT_133,25-34,M,Commercial,Asthma,2024-02-18,98103,Low
+PAT_134,75+,M,Medicare,Cancer,2021-10-15,98104,High
+PAT_135,35-44,M,Commercial,Sports Injury,2024-03-22,98105,Low
+PAT_136,65-74,F,Medicare,Arthritis,2022-08-10,98106,Medium
+PAT_137,18-24,F,Commercial,Pregnancy,2024-05-05,98107,Low
+PAT_138,55-64,F,Medicare,Heart Disease,2022-11-05,98108,High
+PAT_139,45-54,M,Commercial,Depression,2023-04-28,98109,Medium
+PAT_140,25-34,F,Medicaid,Diabetes,2023-12-08,98110,Medium
+PAT_141,75+,F,Medicare,COPD,2021-06-28,98101,High
+PAT_142,35-44,F,Commercial,Anxiety,2023-09-22,98102,Low
+PAT_143,65-74,M,Medicare,Heart Disease,2022-04-05,98103,High
+PAT_144,55-64,M,Commercial,Hypertension,2023-07-12,98104,Medium
+PAT_145,45-54,F,Medicare,Cancer,2022-10-28,98105,High
+PAT_146,18-24,M,Commercial,Asthma,2024-01-22,98106,Low
+PAT_147,25-34,F,Commercial,Pregnancy,2024-06-10,98107,Low
+PAT_148,75+,M,Medicare,Diabetes,2021-09-12,98108,High
+PAT_149,35-44,M,Medicaid,Depression,2023-11-05,98109,Medium
+PAT_150,65-74,F,Medicare,Heart Disease,2022-06-25,98110,High
+PAT_151,55-64,F,Commercial,COPD,2022-12-15,98101,High
+PAT_152,45-54,M,Commercial,Anxiety,2023-08-02,98102,Low
+PAT_153,25-34,M,Medicaid,Sports Injury,2024-04-28,98103,Low
+PAT_154,75+,F,Medicare,Cancer,2021-05-18,98104,High
+PAT_155,35-44,F,Commercial,Diabetes,2023-10-08,98105,Medium
+PAT_156,65-74,M,Medicare,Heart Disease,2022-07-22,98106,High
+PAT_157,18-24,F,Commercial,Depression,2024-02-25,98107,Medium
+PAT_158,55-64,M,Medicare,Arthritis,2023-01-05,98108,Medium
+PAT_159,45-54,F,Commercial,Hypertension,2023-06-18,98109,Medium
+PAT_160,25-34,F,Commercial,Pregnancy,2024-05-02,98110,Low
+PAT_161,75+,M,Medicare,COPD,2021-08-22,98101,High
+PAT_162,35-44,M,Commercial,Asthma,2024-01-12,98102,Low
+PAT_163,65-74,F,Medicare,Heart Disease,2022-04-18,98103,High
+PAT_164,55-64,F,Medicaid,Diabetes,2023-07-28,98104,High
+PAT_165,45-54,M,Commercial,Depression,2023-02-22,98105,Medium
+PAT_166,18-24,M,Commercial,Sports Injury,2024-03-15,98106,Low
+PAT_167,25-34,F,Medicaid,Anxiety,2023-12-22,98107,Low
+PAT_168,75+,F,Medicare,Cancer,2021-10-02,98108,High
+PAT_169,35-44,F,Commercial,Hypertension,2023-05-12,98109,Low
+PAT_170,65-74,M,Medicare,Heart Disease,2022-08-05,98110,High
+PAT_171,55-64,M,Commercial,COPD,2022-11-28,98101,High
+PAT_172,45-54,F,Medicare,Arthritis,2023-04-08,98102,Medium
+PAT_173,25-34,M,Commercial,Asthma,2024-02-08,98103,Low
+PAT_174,75+,M,Medicare,Diabetes,2021-06-15,98104,High
+PAT_175,35-44,F,Commercial,Depression,2023-09-05,98105,Medium
+PAT_176,65-74,F,Medicare,Cancer,2022-03-28,98106,High
+PAT_177,18-24,F,Commercial,Pregnancy,2024-04-05,98107,Low
+PAT_178,55-64,F,Medicare,Heart Disease,2022-10-22,98108,High
+PAT_179,45-54,M,Medicaid,Hypertension,2023-03-15,98109,Medium
+PAT_180,25-34,F,Commercial,Anxiety,2023-11-18,98110,Low
+PAT_181,75+,F,Medicare,COPD,2021-07-08,98101,High
+PAT_182,35-44,M,Commercial,Sports Injury,2024-02-15,98102,Low
+PAT_183,65-74,M,Medicare,Heart Disease,2022-05-05,98103,High
+PAT_184,55-64,M,Commercial,Diabetes,2023-08-18,98104,Medium
+PAT_185,45-54,F,Commercial,Depression,2023-01-28,98105,Medium
+PAT_186,18-24,M,Medicaid,Asthma,2024-03-02,98106,Low
+PAT_187,25-34,F,Commercial,Pregnancy,2024-05-25,98107,Low
+PAT_188,75+,M,Medicare,Cancer,2021-09-25,98108,High
+PAT_189,35-44,F,Medicare,Arthritis,2023-06-02,98109,Medium
+PAT_190,65-74,F,Medicare,Heart Disease,2022-06-12,98110,High
+PAT_191,55-64,F,Medicaid,COPD,2022-09-18,98101,High
+PAT_192,45-54,M,Commercial,Anxiety,2023-05-25,98102,Low
+PAT_193,25-34,M,Commercial,Sports Injury,2024-04-22,98103,Low
+PAT_194,75+,F,Medicare,Diabetes,2021-08-12,98104,High
+PAT_195,35-44,F,Commercial,Hypertension,2023-11-12,98105,Low
+PAT_196,65-74,M,Medicare,Cancer,2022-04-08,98106,High
+PAT_197,18-24,F,Commercial,Depression,2024-01-25,98107,Medium
+PAT_198,55-64,M,Medicare,Heart Disease,2022-11-15,98108,High
+PAT_199,45-54,F,Commercial,Arthritis,2023-04-22,98109,Medium
+PAT_200,25-34,F,Medicaid,Pregnancy,2024-06-05,98110,Low
+PAT_201,75+,M,Medicare,COPD,2021-05-28,98101,High
+PAT_202,35-44,M,Commercial,Asthma,2024-01-08,98102,Low
+PAT_203,65-74,F,Medicare,Heart Disease,2022-03-12,98103,High
+PAT_204,55-64,F,Commercial,Diabetes,2023-07-05,98104,Medium
+PAT_205,45-54,M,Medicaid,Depression,2023-02-05,98105,Medium
+PAT_206,18-24,M,Commercial,Sports Injury,2024-03-28,98106,Low
+PAT_207,25-34,F,Commercial,Anxiety,2023-12-05,98107,Low
+PAT_208,75+,F,Medicare,Cancer,2021-10-18,98108,High
+PAT_209,35-44,F,Medicare,Hypertension,2023-05-28,98109,Medium
+PAT_210,65-74,M,Medicare,Heart Disease,2022-07-28,98110,High
+PAT_211,55-64,M,Commercial,COPD,2022-12-08,98101,High
+PAT_212,45-54,F,Commercial,Arthritis,2023-03-28,98102,Medium
+PAT_213,25-34,M,Medicaid,Asthma,2024-02-12,98103,Low
+PAT_214,75+,M,Medicare,Diabetes,2021-06-28,98104,High
+PAT_215,35-44,F,Commercial,Depression,2023-09-18,98105,Medium
+PAT_216,65-74,F,Medicare,Cancer,2022-04-25,98106,High
+PAT_217,18-24,F,Commercial,Pregnancy,2024-04-18,98107,Low
+PAT_218,55-64,F,Medicare,Heart Disease,2022-10-08,98108,High
+PAT_219,45-54,M,Commercial,Hypertension,2023-03-05,98109,Medium
+PAT_220,25-34,F,Commercial,Anxiety,2023-11-28,98110,Low
+PAT_221,75+,F,Medicare,COPD,2021-07-22,98101,High
+PAT_222,35-44,M,Medicaid,Sports Injury,2024-02-22,98102,Low
+PAT_223,65-74,M,Medicare,Heart Disease,2022-05-22,98103,High
+PAT_224,55-64,M,Commercial,Diabetes,2023-08-08,98104,Medium
+PAT_225,45-54,F,Commercial,Depression,2023-01-18,98105,Medium
+PAT_226,18-24,M,Commercial,Asthma,2024-03-08,98106,Low
+PAT_227,25-34,F,Medicaid,Pregnancy,2024-05-18,98107,Low
+PAT_228,75+,M,Medicare,Cancer,2021-09-08,98108,High
+PAT_229,35-44,F,Commercial,Arthritis,2023-06-15,98109,Medium
+PAT_230,65-74,F,Medicare,Heart Disease,2022-06-28,98110,High
+PAT_231,55-64,F,Commercial,COPD,2022-09-28,98101,High
+PAT_232,45-54,M,Medicare,Anxiety,2023-05-08,98102,Low
+PAT_233,25-34,M,Commercial,Sports Injury,2024-04-08,98103,Low
+PAT_234,75+,F,Medicare,Diabetes,2021-08-28,98104,High
+PAT_235,35-44,F,Medicaid,Hypertension,2023-11-22,98105,Medium
+PAT_236,65-74,M,Medicare,Cancer,2022-04-02,98106,High
+PAT_237,18-24,F,Commercial,Depression,2024-01-15,98107,Medium
+PAT_238,55-64,M,Medicare,Heart Disease,2022-11-25,98108,High
+PAT_239,45-54,F,Commercial,Arthritis,2023-04-12,98109,Medium
+PAT_240,25-34,F,Commercial,Pregnancy,2024-06-15,98110,Low
+PAT_241,75+,M,Medicare,COPD,2021-06-05,98101,High
+PAT_242,35-44,M,Commercial,Asthma,2024-01-18,98102,Low
+PAT_243,65-74,F,Medicare,Heart Disease,2022-03-22,98103,High
+PAT_244,55-64,F,Medicaid,Diabetes,2023-07-18,98104,High
+PAT_245,45-54,M,Commercial,Depression,2023-02-15,98105,Medium
+PAT_246,18-24,M,Medicaid,Sports Injury,2024-03-18,98106,Low
+PAT_247,25-34,F,Commercial,Anxiety,2023-12-15,98107,Low
+PAT_248,75+,F,Medicare,Cancer,2021-10-08,98108,High
+PAT_249,35-44,F,Commercial,Hypertension,2023-05-18,98109,Low
+PAT_250,65-74,M,Medicare,Heart Disease,2022-08-12,98110,High
